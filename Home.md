@@ -1,6 +1,6 @@
 # BitVM
 
-[Big Integer Operations](https://github.com/chainwayxyz/BitVM/wiki/bigint)
+[Big Integer Operations](https://github.com/chainwayxyz/BitVM/wiki/Big-Integer-Operations)
 
 [BN254 Curve Operations](https://github.com/chainwayxyz/BitVM/wiki/BN254-Curve-Operations)
 
